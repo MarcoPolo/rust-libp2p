@@ -31,7 +31,7 @@ snow = { version = "0.9.6", features = ["ring-resolver"], default-features = fal
 snow = { version = "0.9.5", features = ["default-resolver"], default-features = false }
 
 [dev-dependencies]
-futures_ringbuf = "0.4.0"
+futures_ringbuf = "0.5.0"
 quickcheck = { workspace = true }
 tracing-subscriber = { workspace = true, features = ["env-filter"] }
 libp2p-identity = { workspace = true, features = ["rand"] }
